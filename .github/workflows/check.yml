@@ -1,0 +1,17 @@
+name: Benchmark evidence
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  citation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: longevitywxz/OmniAgent@6799519f64a947eaefd503120597f98cff0626df # v0.6.1
+        with:
+          source: results.csv
+          claims: README.md
+          keys: service:service,build:build
+          value: p95:p95
+          unit: unit:unit
+          citation: ref
