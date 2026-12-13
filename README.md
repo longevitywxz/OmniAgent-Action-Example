@@ -4,7 +4,7 @@ This public demonstration is maintained by the OmniAgent author. Both builds ret
 
 | service | build | p95 | unit | ref |
 |---|---|---|---|---|
-| cart | v1 | 73 | ms | R1 |
+| cart | v1 | 73 | ms | R2 |
 
 [Source data](results.csv) · [Workflow](.github/workflows/check.yml) · [OmniAgent](https://github.com/longevitywxz/OmniAgent)
 
